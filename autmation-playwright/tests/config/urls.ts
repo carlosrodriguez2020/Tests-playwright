@@ -1,0 +1,1 @@
+export const URL_SHOPPING_CART = '"http://127.0.0.1:5500/shopping%20cart/index.html"'
